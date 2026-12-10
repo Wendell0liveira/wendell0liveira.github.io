@@ -3,24 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Curriculum vitae of Wendell Oliveira.">
-  <title>Wendell Oliveira · Curriculum Vitae</title>
-  <link rel="stylesheet" href="site.css">
+  <meta name="description" content="Wendell Oliveira, graduate researcher at FGV EMAp working on mean field games, stochastic control, and energy markets.">
+  <title>Wendell Oliveira</title>
+  <link rel="stylesheet" href="site.css?v=academic">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="masthead">
-    <div class="wrap">
-      <a href="./">Wendell Oliveira</a>
+    <div class="wrap masthead-inner">
+      <a class="site-name" href="./">Wendell Oliveira</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="cv.pdf">CV</a>
+      </nav>
     </div>
   </header>
-  <main class="wrap">
-    <div class="cv-heading">
-      <h1>Curriculum vitae</h1>
-      <a class="pdf-link" href="cv.pdf">Open CV (PDF)</a>
-    </div>
-    <object class="cv-preview" data="cv.pdf#view=FitH" type="application/pdf" aria-label="Curriculum vitae PDF preview">
-      <a href="cv.pdf">Open the curriculum vitae PDF</a>
-    </object>
-  </main>
+
+  <div class="wrap page-grid">
+    <aside class="profile" aria-label="Profile">
+      <img class="portrait" src="portrait.jpg" alt="Wendell Oliveira" width="384" height="384">
+      <div class="profile-identity">
+        <p class="profile-name">Wendell Oliveira</p>
+        <p class="profile-fields">Mean field games, stochastic control, and energy markets</p>
+      </div>
+      <ul class="profile-details">
+        <li>Rio de Janeiro, Brazil</li>
+        <li><a href="https://emap.fgv.br/en">FGV EMAp</a></li>
+        <li><a href="https://github.com/Wendell0liveira">GitHub</a></li>
+      </ul>
+    </aside>
+
+    <main id="main">
+      <section class="intro" aria-labelledby="intro-title">
+        <h1 id="intro-title">Hi, I’m Wendell Oliveira.</h1>
+        <p>
+          I’m a master’s student in Applied Mathematics and Data Science
+          at <a href="https://emap.fgv.br/en">FGV EMAp</a> in Rio de Janeiro,
+          advised by Yuri Fahham Saporito.
+        </p>
+        <p>
+          I work on mean field games and stochastic control. My current
+          research uses these tools to study decisions by households and
+          grid operators as rooftop solar and battery storage become more common.
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="cv.pdf">View CV (PDF)</a>
+          <a class="button" href="paper/">Working paper</a>
+        </div>
+      </section>
+
+      <section class="content-section" id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research</h2>
+        <article>
+          <h3><a href="paper/">Ducking the Curve</a></h3>
+          <p>
+            I study when electricity prices can help household batteries smooth
+            net demand in Brazil’s power system, and how much flexibility
+            independent households can deliver compared with coordinated storage.
+          </p>
+        </article>
+      </section>
+
+      <section class="content-section" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul class="education">
+          <li>
+            <div><h3>M.Sc. in Applied Mathematics and Data Science</h3><p>FGV EMAp</p></div>
+            <span>Expected March 2027</span>
+          </li>
+          <li>
+            <div><h3>B.Sc. in Applied Mathematics</h3><p>FGV EMAp</p></div>
+            <span>2024</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
